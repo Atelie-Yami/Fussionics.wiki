@@ -1,0 +1,1 @@
+Informações do jogo e como jogar.
